@@ -1,0 +1,1 @@
+"""Evaluation harness for the research digest agent."""

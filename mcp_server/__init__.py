@@ -1,0 +1,1 @@
+"""Research Digest MCP server — a semi-autonomous agent backend for nanobot."""

@@ -1,0 +1,122 @@
+[
+  {
+    "example_id": "p1_c1",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2408.11049",
+    "candidate_title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding",
+    "candidate_abstract": "We present MagicDec which demonstrates that speculative decoding can achieve speedup for moderate to long sequences even in high-throughput batch settings by using sparse KV caches for drafting. We analyze the factors that determine speculative decoding efficiency across batch sizes and sequence lengths, identifying a critical sequence length beyond which speculative decoding achieves higher speedups for larger batches, contrary to prior findings.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c2",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2402.02716",
+    "candidate_title": "Understanding the planning of LLM agents: A survey",
+    "candidate_abstract": "As Large Language Models have shown significant intelligence, the progress to leverage LLMs as planning modules of autonomous agents has attracted more attention. This survey provides the first systematic view of LLM-based agents planning, covering recent works aiming to improve planning ability. We provide a taxonomy of existing works on LLM-Agent planning, which can be categorized into Task Decomposition, Plan Selection, External Module, Reflection and Memory.",
+    "is_relevant": false,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c3",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2502.10424",
+    "candidate_title": "QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache",
+    "candidate_abstract": "We propose QuantSpec, a novel self-speculative decoding framework where the draft model shares the architecture of the target model but employs a hierarchical 4-bit quantized KV cache and 4-bit quantized weights for acceleration. QuantSpec maintains high acceptance rates greater than 90% and reliably provides consistent end-to-end speedups up to 2.5x, outperforming other self-speculative decoding methods that use sparse KV cache for long-context LLM inference.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c4",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2503.12687",
+    "candidate_title": "AI Agents: Evolution, Architecture, and Real-World Applications",
+    "candidate_abstract": "The concept of an AI agent refers to a system or program that is capable of autonomously performing tasks on behalf of a user or another system by designing its workflow and utilizing available tools. This survey describes the evolution of AI agents accelerated by breakthroughs in large language models, covering architecture categories including simple reflex agents, model-based agents, goal-based agents, utility-based agents, and learning agents.",
+    "is_relevant": false,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c5",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2604.07815",
+    "candidate_title": "AsyncTLS: Efficient Generative LLM Inference with Asynchronous Two-level Sparse Attention",
+    "candidate_abstract": "Long-context inference in LLMs faces the dual challenges of quadratic attention complexity and prohibitive KV cache memory. We propose AsyncTLS, a hierarchical sparse attention system that combines coarse-grained block filtering with fine-grained token selection to balance accuracy and efficiency, coupled with an asynchronous offloading engine that overlaps KV cache transfers with computation via temporal locality exploitation.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c6",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2308.03427",
+    "candidate_title": "TPTU: Large Language Model-based AI Agents for Task Planning and Tool Usage",
+    "candidate_abstract": "With recent advancements in natural language processing, Large Language Models have emerged as powerful tools for various real-world applications. Despite their prowess, the intrinsic generative abilities of LLMs may prove insufficient for handling complex tasks which necessitate a combination of task planning and the usage of external tools. We propose a structured framework tailored for LLM-based AI Agents and design two distinct types of agents to execute the inference process.",
+    "is_relevant": false,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c7",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2504.11320",
+    "candidate_title": "Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints",
+    "candidate_abstract": "Large Language Models power many modern applications, but their inference procedure poses unique scheduling challenges: the Key-Value cache grows dynamically during response generation, and memory overflow triggers eviction that can cascade into system-wide failures. This paper formulates LLM inference optimization as a multi-stage online scheduling problem and derives the WAIT algorithm, which uses threshold-based batching to prevent eviction by keeping the system near load balance.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c8",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2601.05047",
+    "candidate_title": "Challenges and Research Directions for Large Language Model Inference Hardware",
+    "candidate_abstract": "Large Language Model inference is hard. The autoregressive Decode phase of the underlying Transformer model makes LLM inference fundamentally different from training. Exacerbated by recent AI trends, the primary challenges are memory and interconnect rather than compute. We highlight four architecture research opportunities: High Bandwidth Flash for 10X memory capacity with HBM-like bandwidth, Processing-Near-Memory and 3D memory-logic stacking for high memory bandwidth, and low-latency interconnect.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c9",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2509.09505",
+    "candidate_title": "Combating the Memory Walls: Optimization Pathways for Long-Context Agentic LLM Inference",
+    "candidate_abstract": "Agentic LLM inference tasks involve much longer context lengths to capture complex inputs such as entire webpage DOMs or complicated tool-call trajectories. This generates significant off-chip memory traffic constrained by bandwidth and capacity walls. We introduce PLENA, a hardware-software co-designed system built around three core optimization pathways: a flattened systolic-array architecture, an asymmetric quantization scheme, and native support for FlashAttention.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c10",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2503.09572",
+    "candidate_title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+    "candidate_abstract": "We present Plan-and-Act, a framework that improves web agent performance by decomposing the task into explicit planning and execution phases. We fine-tune separate Planner and Executor models on synthesized datasets and show that this decomposition significantly outperforms end-to-end approaches on WebArena and WebVoyager benchmarks.",
+    "is_relevant": false,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c11",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2512.02337",
+    "candidate_title": "SpecPV: Improving Self-Speculative Decoding for Long-Context Generation via Partial Verification",
+    "candidate_abstract": "We propose SpecPV, a self-speculative decoding approach that performs fast verification using partial KV cache and periodically applies full verification to eliminate accumulated errors. By accelerating the verification stage within speculative decoding, SpecPV achieves up to 6x decoding speedup compared with standard autoregressive decoding with only minor accuracy degradation.",
+    "is_relevant": true,
+    "prior_memory": [],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "p1_c12",
+    "profile_description": "You work on efficient LLM inference, specifically KV-cache optimization and speculative decoding. You care about systems-level engineering wins and practical deployment, not pure theory or benchmark-chasing papers.",
+    "candidate_id": "2601.01743",
+    "candidate_title": "AI Agent Systems: Architectures, Applications, and Evaluation",
+    "candidate_abstract": "Foundation models have made natural language a practical interface for computation, but most real tasks are not single-turn question answering. They involve gathering information from multiple sources, maintaining state over time, choosing among tools, and executing multi-step actions under constraints. AI agents address this gap by coupling a foundation model with an execution loop that can observe an environment, plan, call tools, update memory, and verify outcomes.",
+    "is_relevant": false,
+    "prior_memory": [],
+    "expected_grounding": null
+  }
+]

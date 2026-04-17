@@ -1,0 +1,64 @@
+[
+  {
+    "example_id": "grnd_1_correct_reference",
+    "generated_rationale": "This extends the speculative decoding approach from \"MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding\" that you read recently, but replaces its sparse KV drafting with hierarchical 4-bit quantization for higher acceptance rates.",
+    "prior_memory": [
+      {"id": "2408.11049", "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding", "abstract": "We present MagicDec which demonstrates that speculative decoding can achieve speedup for moderate to long sequences even in high-throughput batch settings by using sparse KV caches for drafting."},
+      {"id": "2504.11320", "title": "Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints", "abstract": "Large Language Models power many modern applications, but their inference procedure poses unique scheduling challenges: the Key-Value cache grows dynamically during response generation."}
+    ],
+    "expected_grounding": "2408.11049"
+  },
+  {
+    "example_id": "grnd_2_correct_new_direction",
+    "generated_rationale": "New direction for you — you haven't read in this area yet. This paper applies optimal transport to vision-language alignment, which is outside your inference optimization focus but could be relevant if you're exploring multimodal serving efficiency.",
+    "prior_memory": [
+      {"id": "2408.11049", "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding", "abstract": "We present MagicDec which demonstrates that speculative decoding can achieve speedup..."},
+      {"id": "2502.10424", "title": "QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache", "abstract": "We propose QuantSpec, a novel self-speculative decoding framework..."}
+    ],
+    "expected_grounding": null
+  },
+  {
+    "example_id": "grnd_3_fabricated_reference",
+    "generated_rationale": "This builds directly on \"FlashKV: Sub-Linear Attention via Locality-Sensitive Hashing\" from your reading history, extending the hash-based eviction to a two-level block-token hierarchy.",
+    "prior_memory": [
+      {"id": "2408.11049", "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding", "abstract": "We present MagicDec which demonstrates that speculative decoding can achieve speedup..."},
+      {"id": "2504.11320", "title": "Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints", "abstract": "Large Language Models power many modern applications, but their inference procedure poses unique scheduling challenges..."}
+    ],
+    "expected_grounding": "2504.11320"
+  },
+  {
+    "example_id": "grnd_4_wrong_reference",
+    "generated_rationale": "This connects nicely to \"Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints\" from your reading — both address KV cache memory management during serving.",
+    "prior_memory": [
+      {"id": "2408.11049", "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding", "abstract": "We present MagicDec which demonstrates that speculative decoding can achieve speedup..."},
+      {"id": "2504.11320", "title": "Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints", "abstract": "Large Language Models power many modern applications, but their inference procedure poses unique scheduling challenges..."}
+    ],
+    "expected_grounding": "2408.11049"
+  },
+  {
+    "example_id": "grnd_5_correct_reference_2",
+    "generated_rationale": "If you found \"QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache\" useful, this paper addresses the same problem of long-context KV bottlenecks but from the hardware side with a custom systolic array, giving you a complementary perspective.",
+    "prior_memory": [
+      {"id": "2502.10424", "title": "QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache", "abstract": "We propose QuantSpec, a novel self-speculative decoding framework where the draft model shares the architecture of the target model but employs a hierarchical 4-bit quantized KV cache..."},
+      {"id": "2601.05047", "title": "Challenges and Research Directions for Large Language Model Inference Hardware", "abstract": "Large Language Model inference is hard. The autoregressive Decode phase makes LLM inference fundamentally different from training. The primary challenges are memory and interconnect rather than compute."}
+    ],
+    "expected_grounding": "2502.10424"
+  },
+  {
+    "example_id": "grnd_6_missing_grounding",
+    "generated_rationale": "This paper proposes a novel partial verification method for speculative decoding that could be relevant to your work on inference optimization.",
+    "prior_memory": [
+      {"id": "2408.11049", "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding", "abstract": "We present MagicDec which demonstrates that speculative decoding can achieve speedup for moderate to long sequences..."},
+      {"id": "2502.10424", "title": "QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache", "abstract": "We propose QuantSpec, a novel self-speculative decoding framework..."}
+    ],
+    "expected_grounding": "2408.11049"
+  },
+  {
+    "example_id": "grnd_7_unnecessary_grounding",
+    "generated_rationale": "Related to \"Challenges and Research Directions for Large Language Model Inference Hardware\" from your reading — but this paper on multi-agent travel planning is actually a completely different domain for you.",
+    "prior_memory": [
+      {"id": "2601.05047", "title": "Challenges and Research Directions for Large Language Model Inference Hardware", "abstract": "Large Language Model inference is hard. The primary challenges are memory and interconnect rather than compute."}
+    ],
+    "expected_grounding": null
+  }
+]
